@@ -2,9 +2,19 @@
 
 In this second version of the project, I decided to start fresh. With the idea of doing something original, creative, and inspired by other developers who turned their websites into games (like [bruno-simon.com](https://bruno-simon.com/)), I created a game to present my skills in different programming languages and frameworks in a fun and interactive way. 🚀
 
-## Pagina Inicial
+## Open The Game
 
-The initial scene of the game, where you can either enter the rabbit hole 🐇 and start playing — exploring my skills through gamification — or open a PDF for a more "traditional" view of my résumé.
+To start playing the game open the modal by clicking the computer icon button on the right bottom corner, that will open up a modal with multiple options:
+
+![Open Modal](./assets/V-PDF/Modal.png)
+
+Click on the option: `Let's play a game`/`Jogar CV Interativo` and have fun:)
+
+Or you can just click on this link: https://201flaviosilva.github.io/_/game
+
+## Start Page
+
+The initial scene of the game, where you can either enter the rabbit hole 🐇 and start playing —> exploring my skills through gamification, or open back to PDF;
 
 ![Index Scene](./assets/V2/Index.png)
 
@@ -12,11 +22,16 @@ The initial scene of the game, where you can either enter the rabbit hole 🐇 a
 
 This is where the game truly begins. In this interactive menu, the player controls a spaceship using the keyboard and can choose between several options:
 
-- [Options](#options)
-- [Pascal Game](#pascal-game)
-- [Web Game](#web-game)
-- [Gaming Game](#gaming-game)
-- [Snake Game](#snake-game)
+- [V2 Phaser Game](#v2-phaser-game)
+	- [Open The Game](#open-the-game)
+	- [Start Page](#start-page)
+	- [Start Page](#start-page-1)
+	- [Options](#options)
+	- [Pascal Game](#pascal-game)
+	- [Web Game](#web-game)
+	- [Gaming Game](#gaming-game)
+	- [Snake Game](#snake-game)
+	- [Assets](#assets)
 
 ![Start Scene](./assets/V2/Start.png)
 
