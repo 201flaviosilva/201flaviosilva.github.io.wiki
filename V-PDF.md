@@ -13,7 +13,7 @@ The project was built entirely with HTML, CSS/SCSS, and a bit of JavaScript for 
 You can open the modal by clicking the computer 💻 icon button in the bottom-right corner.
 
 After clicking, a modal will appear with several options:
-- `Let's play a game` / `Jogar CV Interativo` → Opens an interactive game version of my CV. You can learn more about it [here: V2 Phaser Game](./V2-Phaser-Game.md), or play it directly [here: play the game](https://201flaviosilva.github.io/_/game);
+- `Let's play a game` / `Jogar CV Interativo` → Opens an interactive game version of my CV. You can learn more about it [here: V2 Phaser Game](./V2-Phaser-Game.md), or play it directly [here: play the game](https://201flaviosilva.github.io/s/game);
 - `GitHub` → Opens my [GitHub page](https://github.com/201flaviosilva);
 - `GitLab` → Opens my [GitLab page](https://gitlab.com/201flaviosilva);
 - `LinkedIn` → Opens my [LinkedIn profile](https://www.linkedin.com/in/fl%C3%A1vio-silva-2b069b146/);

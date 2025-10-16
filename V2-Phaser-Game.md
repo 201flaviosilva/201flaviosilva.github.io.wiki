@@ -10,7 +10,7 @@ To start playing the game open the modal by clicking the computer icon button on
 
 Click on the option: `Let's play a game`/`Jogar CV Interativo` and have fun:)
 
-Or you can just click on this link: https://201flaviosilva.github.io/_/game
+Or you can just click on this link: https://201flaviosilva.github.io/s/game
 
 ## Start Page
 
