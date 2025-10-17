@@ -14,24 +14,15 @@ Or you can just click on this link: https://201flaviosilva.github.io/s/game
 
 ## Start Page
 
-The initial scene of the game, where you can either enter the rabbit hole 🐇 and start playing —> exploring my skills through gamification, or open back to PDF;
-
-![Index Scene](./assets/V2/Index.png)
-
-## Start Page
+The initial scene of the game, where you can either enter the rabbit hole 🐇 and start playing —> exploring my skills through gamification.
 
 This is where the game truly begins. In this interactive menu, the player controls a spaceship using the keyboard and can choose between several options:
 
-- [V2 Phaser Game](#v2-phaser-game)
-	- [Open The Game](#open-the-game)
-	- [Start Page](#start-page)
-	- [Start Page](#start-page-1)
-	- [Options](#options)
-	- [Pascal Game](#pascal-game)
-	- [Web Game](#web-game)
-	- [Gaming Game](#gaming-game)
-	- [Snake Game](#snake-game)
-	- [Assets](#assets)
+- [Options](#options)
+- [Pascal Game](#pascal-game)
+- [Web Game](#web-game)
+- [Gaming Game](#gaming-game)
+- [Snake Game](#snake-game)
 
 ![Start Scene](./assets/V2/Start.png)
 
