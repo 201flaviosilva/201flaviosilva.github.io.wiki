@@ -86,7 +86,7 @@ From the root of the repository:
 npm run start:game
 ```
 
-- `npm run build` builds the game into `game/dist/`.
+- `npm run build:game` builds the game into `game/dist/`.
 - Add `?debug=true` to the game's URL to turn on its debug mode, which is meant for development.
 
 ## Assets

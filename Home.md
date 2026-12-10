@@ -22,7 +22,7 @@ Use the sidebar to jump between pages.
 |---|---|
 | `PDF/` | The PDF CV page (English and Portuguese), built with HTML, CSS/SCSS and a little JavaScript. |
 | `game/` | The Phaser game, built with Vite. |
-| `scripts/moveBuild.js` | Gathers everything into `dist/`: the PDF CV at the root and the game at `/s/game`. |
+| `scripts/build-dist.js` | Gathers everything into `dist/`: the PDF CV files at the root and the game at `/s/game`. |
 | `.github/` | GitHub Actions workflows (deploy and CodeQL) and the Dependabot configuration. |
 
 The repository uses **npm workspaces**: the root `package.json` manages the root tools and the `game/` workspace, with a single `package-lock.json`.
@@ -52,8 +52,9 @@ npm start
 | `npm start` | Starts the game and the PDF CV together. |
 | `npm run start:game` | Starts only the game (Vite dev server). |
 | `npm run start:pdf` | Serves only the PDF CV on port 8080, with live reload. |
-| `npm run build` | Builds the game into `game/dist/`. |
-| `npm run copy-build` | Puts the PDF CV and the built game together in `dist/`, ready to publish. |
+| `npm run build` | Builds the game and assembles `dist/`, ready to publish. |
+| `npm run build:game` | Builds only the game into `game/dist/`. |
+| `npm run preview` | Serves `dist/` on port 8090, to check the build before publishing. |
 
 Tip: add `?debug=true` to the game's URL to turn on its debug mode, which is meant for development.
 
@@ -62,6 +63,6 @@ Tip: add `?debug=true` to the game's URL to turn on its debug mode, which is mea
 Every push to `main` runs the **Github Pages Deploy** workflow:
 
 1. `npm ci` installs everything (root tools and the game).
-2. `npm run build` builds the game.
-3. `npm run copy-build` assembles `dist/`.
+2. `npm run build:game` builds the game.
+3. `npm run build:dist` assembles `dist/` (steps 2 and 3 run together as `npm run build`).
 4. `dist/` is published to the `gh-pages` branch, which GitHub Pages serves.

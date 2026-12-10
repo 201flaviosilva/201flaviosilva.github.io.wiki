@@ -65,4 +65,4 @@ From the root of the repository:
 npm run start:pdf
 ```
 
-This serves the `PDF/` folder on port 8080, with live reload. Open `http://localhost:8080/?lang=pt` to see the Portuguese version.
+This serves the `PDF/` folder on port 8080, with live reload, and recompiles `PDF/style.scss` into `style.css` every time you save it. Edit the SCSS, not the CSS. Open `http://localhost:8080/?lang=pt` to see the Portuguese version.
