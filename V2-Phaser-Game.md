@@ -38,7 +38,7 @@ In this scene, the player can:
 
 ## Pascal Game
 
-A Super Mario-style game (strongly inspired by its first level) where I pay tribute to the first two programming languages I learned: [Pascal/PacalZim](https://pascalzimbr.blogspot.com/) and [Lazarus](https://www.lazarus-ide.org/).
+A Super Mario-style game (strongly inspired by its first level) where I pay tribute to the first two programming languages I learned: [Pascal/PascalZim](https://pascalzimbr.blogspot.com/) and [Lazarus](https://www.lazarus-ide.org/).
 
 The Goombas are replaced by Duke, the Java mascot, symbolizing the language that gave me many headaches and sleepless nights. 😅
 
@@ -60,7 +60,7 @@ The spaceship's shots alternate between the Godot and Phaser logos, and each sho
 
 This time, to change things up, the player controls Duke — yes, I finally gave Duke the role of the good guy! 🦸‍♂️
 
-![Gamming Game](./assets/V2/Game.png)
+![Gaming Game](./assets/V2/Game.png)
 
 ## Snake Game
 
@@ -72,6 +72,23 @@ Once again, Duke (representing Java) makes a special appearance — this time as
 
 ![Snake Game](./assets/V2/Snake.png)
 
+## Tech Stack
+
+- [Phaser 4](https://phaser.io/) as the game engine, with Arcade Physics.
+- [Vite 8](https://vite.dev/) for the dev server and the build. Phaser is bundled in its own chunk, so updates to the game code don't invalidate the cached engine.
+- The game was first written for Phaser 3 and was upgraded to Phaser 4 in December 2026.
+
+## Run Locally
+
+From the root of the repository:
+
+```bash
+npm run start:game
+```
+
+- `npm run build` builds the game into `game/dist/`.
+- Add `?debug=true` to the game's URL to turn on its debug mode, which is meant for development.
+
 ## Assets
 
-Some of the assets were built by me using [Piskel App](https://www.piskelapp.com/), but others, mainly the ones used on the Pascal Game/Sumer Mario game, are from [gameart2d](https://www.gameart2d.com/) team.
+Some of the assets were built by me using [Piskel App](https://www.piskelapp.com/), but others, mainly the ones used on the Pascal Game/Super Mario game, are from [gameart2d](https://www.gameart2d.com/) team.
